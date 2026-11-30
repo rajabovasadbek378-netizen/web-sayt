@@ -1,14 +1,237 @@
-nav{
-    align-items: center;
-    margin-top: 40px;
-    display: flex;
+/* Umumiy sozlamalar */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
-nav a{
-    text-decoration: none;
-    margin-left: 40px;
-    color: white;
-}
-body{
+
+body {
     background-color: rgb(40, 40, 40);
     color: white;
+    font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+}
+
+/* Konteyner: barcha kontentni ekran markazida ushlab turadi */
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid rgb(70, 70, 70);
+    margin: 70px 0;
+}
+
+/* Tugmalar (Buttons) */
+.btn {
+    padding: 12px 24px;
+    border-radius: 25px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background-color: rgb(255, 102, 0);
+    color: white;
+}
+
+.btn-secondary {
+    background-color: white;
+    color: rgb(40, 40, 40);
+}
+
+.btn-large {
+    padding: 16px 36px;
+    font-size: 20px;
+}
+
+/* Navigatsiya (Navbar) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: rgb(255, 102, 0);
+}
+
+/* Hero qismi */
+.hero {
+    text-align: center;
+    max-width: 850px;
+    margin: 80px auto;
+}
+
+.hero h1 {
+    font-size: clamp(26px, 4vw, 42px); /* Ekran kichrayganda shrift ham moslashadi */
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    color: orangered;
+    font-size: clamp(18px, 2.5vw, 24px);
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Grid tizimlari (Avtomatik moslashuvchan ustunlar) */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+/* Kartochkalar dizayni */
+.card {
+    background-color: rgb(54, 54, 54);
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+    font-size: 22px;
+}
+
+.card p {
+    color: #cccccc;
+}
+
+/* Demos qismi */
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: clamp(30px, 4vw, 48px);
+    margin-bottom: 20px;
+}
+
+.demo-card {
+    background-color: rgb(54, 54, 54);
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.demo-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Features qismi */
+.feature-card {
+    background-color: rgb(19, 19, 69);
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.feature-card h3 {
+    margin: 15px 0;
+    font-size: 20px;
+}
+
+.feature-card p {
+    color: #d1d5db;
+    font-size: 15px;
+}
+
+/* FAQ qismi */
+.faq-item {
+    background-color: rgb(54, 54, 54);
+    padding: 25px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Footer qismi */
+.footer-cta {
+    text-align: center;
+    padding-bottom: 80px;
+}
+
+.footer-cta h2 {
+    margin-bottom: 10px;
+    color: #cccccc;
+}
+
+/* Planshet va telefonlar uchun qo'shimcha moslashuv */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        margin: 50px auto;
+    }
 }
