@@ -1,0 +1,14 @@
+nav{
+    align-items: center;
+    margin-top: 40px;
+    display: flex;
+}
+nav a{
+    text-decoration: none;
+    margin-left: 40px;
+    color: white;
+}
+body{
+    background-color: rgb(40, 40, 40);
+    color: white;
+}
